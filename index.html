@@ -6,9 +6,9 @@
 <meta name="robots" content="noindex,nofollow">
 <title>خانه آرامش رهورا | پیشنهاد همکاری تولید محتوا</title>
 <meta name="description" content="پیشنهاد برنامه سه‌ماهه اینستاگرام برای استودیوی یوگا رهورا · نشان استدیو">
-<link rel="preload" href="fonts/Pinar-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css">
 <style>
-section{width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;position:relative;transform-origin:0 0;padding:128px 128px 160px;background:#0D1A18;color:#F3ECDD;font-family:'Pinar',Tahoma,sans-serif;display:flex;flex-direction:column}
+section{width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;position:relative;transform-origin:0 0;padding:128px 128px 160px;background:#0D1A18;color:#F3ECDD;font-family:'Pinar','Vazirmatn',Tahoma,sans-serif;display:flex;flex-direction:column}
 .fill{flex:1}
 .rows2{grid-template-rows:1fr 1fr}
 h1{font-size:132px;font-weight:900;line-height:1.5;color:#F3ECDD;margin:0}
@@ -69,13 +69,45 @@ td{text-align:right}
 @font-face{font-family:'Pinar';src:url(fonts/Pinar-Bold.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:'Pinar';src:url(fonts/Pinar-Black.woff2) format('woff2');font-weight:900;font-display:swap}
 html,body{margin:0;background:#060D0C;overflow-x:hidden}
+section{background:radial-gradient(1100px 700px at 88% -12%,#1E3F37 0%,rgba(30,63,55,0) 62%),radial-gradient(900px 620px at -5% 112%,rgba(214,147,107,.22) 0%,rgba(214,147,107,0) 60%),#0A1513;isolation:isolate}
+.bg,.scrim,.ring,.ring2,.sunup,.land{z-index:-1}
+h2{background:linear-gradient(270deg,#F3ECDD 35%,#E3C98F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.02));border:1px solid rgba(201,168,108,.22);box-shadow:0 40px 70px -40px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.07)}
+.card2{background:linear-gradient(160deg,rgba(201,168,108,.20),rgba(201,168,108,.05));border-color:rgba(201,168,108,.42)}
+.strip{background:linear-gradient(270deg,rgba(201,168,108,.16),rgba(201,168,108,.05));border:1px solid rgba(201,168,108,.22)}
+.badge{background:linear-gradient(140deg,#EBD29C,#B8924F);box-shadow:0 12px 26px -8px rgba(201,168,108,.65)}
+.big,.quote{background:linear-gradient(180deg,#F3DFAE,#B8924F);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big{filter:drop-shadow(0 12px 30px rgba(201,168,108,.28))}
+table{border-collapse:separate;border-spacing:0;border-radius:24px;overflow:hidden;border:1px solid rgba(201,168,108,.22)}
+th,td{padding:.42em .8em}
+th{background:rgba(201,168,108,.17)}
+td{border-top:1px solid rgba(255,255,255,.055)}
+.alt{background:rgba(255,255,255,.035)}
+.tot{background:rgba(201,168,108,.2)}
+@keyframes float{from{transform:translate(0,0)}to{transform:translate(70px,45px)}}
+.ring{left:-180px;top:-200px;width:640px;height:640px;border:none;border-radius:50%;background:radial-gradient(circle,rgba(201,168,108,.17),rgba(201,168,108,0) 66%);animation:float 14s ease-in-out infinite alternate}
+.ring2{left:1380px;top:560px;width:780px;height:780px;border:none;border-radius:50%;background:radial-gradient(circle,rgba(214,147,107,.15),rgba(214,147,107,0) 66%);animation:float 19s ease-in-out infinite alternate-reverse}
+.sun{background:radial-gradient(circle at 35% 30%,#F3BD97,#D6936B 55%,#B36E48)}
+.b1{background:radial-gradient(circle,#1B3530,#11211E)}
+.b3{background:radial-gradient(circle at 35% 30%,#F3BD97,#D6936B 60%,#B36E48);box-shadow:0 0 90px 10px rgba(214,147,107,.45)}
+.bg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;display:none}
+.scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;display:none}
+.has-img>.bg,.has-img>.scrim{display:block}
+.has-img>.scrim{background:linear-gradient(270deg,rgba(8,16,15,.94) 0%,rgba(8,16,15,.80) 48%,rgba(8,16,15,.30) 100%)}
+#beyond.has-img>.scrim{background:rgba(8,16,15,.82)}
+.has-img>.sunup,.has-img>.land,.has-img>.ring,.has-img>.ring2{display:none}
+.orbimg{position:absolute;left:0;top:0;width:520px;height:520px;border-radius:50%;object-fit:cover;display:none;border:3px solid rgba(201,168,108,.5);box-sizing:border-box;box-shadow:0 0 120px rgba(214,147,107,.35)}
+.orbimg.ok{display:block}
+.orbimg.ok~.b1,.orbimg.ok~.b2,.orbimg.ok~.b3{display:none}
+.imgcard{display:none;padding:0;overflow:hidden;flex:.8}
+.imgcard.ok{display:flex}
+.imgcard img{width:100%;height:100%;object-fit:cover}
 body.paged{height:100vh;overflow:hidden}
 body.paged section{position:absolute;left:0;top:0}
 body.paged section:not(.on){display:none}
 body.scroll section{margin:0 0 12px}
 section:not(.on) .in,section:not(.on) .pop,section:not(.on) .sunup{animation:none;opacity:0}
 @keyframes fadein{from{opacity:0}}
-body.paged section.on{animation:fadein .45s ease both}
 #nav{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:rgba(13,26,24,.82);border:1px solid #2C4A44;border-radius:999px;padding:6px 10px;font-family:'Pinar',Tahoma,sans-serif;direction:rtl;opacity:.35;transition:opacity .25s}
 #nav:hover,#nav.show{opacity:1}
 #nav button{all:unset;cursor:pointer;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#F3ECDD;font-size:20px}
@@ -89,7 +121,8 @@ body.scroll #bar{display:none}
 </head>
 <body class="paged">
 <section id="cover" lang="fa" dir="rtl">
-<div class="sunup" style="position:absolute;left:260px;top:430px;width:420px;height:420px"><div class="sun glow"></div></div><svg class="land" aria-hidden="true" viewBox="0 0 1920 380" width="1920" height="380" data-h="380" style="position:absolute;left:0;top:700px"></svg><img class="in" style="--i:9;position:absolute;left:128px;top:96px;width:250px;height:207px;object-fit:contain" src="logo.webp" alt="لوگوی نشان استدیو">
+<img class="bg" data-bg src="img/studio.jpg" alt=""><div class="scrim"></div>
+<div class="sunup" style="position:absolute;left:260px;top:430px;width:420px;height:420px"><div class="sun glow"></div></div><svg class="land" aria-hidden="true" viewBox="0 0 1920 380" width="1920" height="380" data-h="380" style="position:absolute;left:0;top:700px"></svg><img class="in" style="--i:9;position:absolute;left:128px;top:96px;width:250px;height:207px;object-fit:contain" src="logo.webp" onerror="this.remove()" alt="لوگوی نشان استدیو">
 <p class="eyebrow in" style="font-size:34px;margin:40px 0 0">پیشنهاد همکاری تولید محتوا</p>
 <h1 class="in" style="--i:2;margin:16px 0 0">خانه آرامش رهورا</h1>
 <p class="in" style="--i:4;font-size:44px;line-height:1.6;color:#F3ECDD">برنامه سه‌ماهه اینستاگرام برای استودیوی یوگا</p>
@@ -120,7 +153,7 @@ body.scroll #bar{display:none}
 <div style="width:980px"><p class="quote in" style="--i:2">«همین نزدیکی، جایی برای مکث»</p>
 <p class="lead in" style="--i:3">رهورا را «خانه» محله معرفی می‌کنیم: جایی آشنا که مخاطب می‌تواند هر هفته به آن برگردد. آرامش را نشان می‌دهیم، نه اینکه درباره‌اش شعار بدهیم.</p>
 <div class="col" style="gap:16px"><div class="strip in" style="--i:4"><p class="cb2"><span class="gold"><b>امضای صوتی:</b></span> گذر از صدای خیابان به سکوت سالن</p></div><div class="strip in" style="--i:5"><p class="cb2"><span class="gold"><b>امضای تصویری:</b></span> نور طبیعی، جزئیات نزدیک و تدوین آرام</p></div><div class="strip in" style="--i:6"><p class="cb2"><span class="gold"><b>لحن:</b></span> خودمانی و محترمانه؛ بدون وعده درمانی</p></div></div></div>
-<div style="position:absolute;left:150px;top:300px;width:520px;height:520px"><div class="b1 br2"></div><div class="b2 br"></div><div class="b3 br2"></div></div>
+<div style="position:absolute;left:150px;top:300px;width:520px;height:520px"><img class="orbimg br2" data-bg src="img/bowl.jpg" alt=""><div class="b1 br2"></div><div class="b2 br"></div><div class="b3 br2"></div></div>
 <p class="sm cen in" style="--i:7;position:absolute;left:150px;top:840px;width:520px">دم · مکث · بازدم</p>
 <p class="fr">خانه آرامش رهورا · پیشنهاد همکاری تولید محتوا</p><p class="fl">۴</p>
 </section>
@@ -146,7 +179,7 @@ body.scroll #bar{display:none}
 <section id="anim" lang="fa" dir="rtl">
 <div class="ring"></div><div class="ring2"></div>
 <p class="eyebrow in">خط ۲ و ۳ · انیمیشن</p>
-<h2 class="in" style="--i:1">آنچه دوربین نمی‌تواند نشان بدهد</h2><div class="row fill"><div class="card in" style="--i:2;gap:14px"><div class="hd"><h3 class="gold">انیمیشن آموزشی</h3><p class="tag">۲ در ماه</p></div><div class="strip" style="padding:16px 26px"><p class="cb2"><b>با این ویدیو نفس بکش</b></p><p class="sm">دایره‌ای که با ریتم دم و بازدم بزرگ و کوچک می‌شود.</p></div><div class="strip" style="padding:16px 26px"><p class="cb2"><b>کدام عضله کار می‌کند؟</b></p><p class="sm">آناتومی ساده هر حرکت، با نمایش عضله‌های درگیر.</p></div><div class="strip" style="padding:16px 26px"><p class="cb2"><b>واژه‌نامه یوگا</b></p><p class="sm">هر قسمت یک اصطلاح: آسانا، پرانایاما، شاواسانا.</p></div></div><div class="card in" style="--i:4;gap:12px"><div class="hd"><h3 class="gold">انیمیشن داستانی «رها»</h3><p class="tag">۲ قسمت در ماه</p></div><p class="cb2">رها کارمندی است که بین ترافیک، جلسه و اعلان‌های گوشی گیر کرده و کم‌کم راهش به خانه آرامش باز می‌شود.</p><p class="cb2"><span class="terra"><b>قسمت ۱:</b></span> دوشنبه‌ای که تمام نمی‌شد</p><p class="cb2"><span class="terra"><b>قسمت ۲:</b></span> جلسه اول و ترس از بلد نبودن</p><p class="cb2"><span class="terra"><b>قسمت ۳:</b></span> یک ساعت بدون گوشی</p><p class="sm">هر دو هفته یک قسمت ۱۵ تا ۲۰ ثانیه‌ای، با روز انتشار ثابت؛ شش قسمت در سه ماه. طنز اختصاصی برند.</p></div></div>
+<h2 class="in" style="--i:1">آنچه دوربین نمی‌تواند نشان بدهد</h2><div class="row fill"><div class="card in" style="--i:2;gap:14px"><div class="hd"><h3 class="gold">انیمیشن آموزشی</h3><p class="tag">۲ در ماه</p></div><div class="strip" style="padding:16px 26px"><p class="cb2"><b>با این ویدیو نفس بکش</b></p><p class="sm">دایره‌ای که با ریتم دم و بازدم بزرگ و کوچک می‌شود.</p></div><div class="strip" style="padding:16px 26px"><p class="cb2"><b>کدام عضله کار می‌کند؟</b></p><p class="sm">آناتومی ساده هر حرکت، با نمایش عضله‌های درگیر.</p></div><div class="strip" style="padding:16px 26px"><p class="cb2"><b>واژه‌نامه یوگا</b></p><p class="sm">هر قسمت یک اصطلاح: آسانا، پرانایاما، شاواسانا.</p></div></div><div class="card in" style="--i:4;gap:12px"><div class="hd"><h3 class="gold">انیمیشن داستانی «رها»</h3><p class="tag">۲ قسمت در ماه</p></div><p class="cb2">رها کارمندی است که بین ترافیک، جلسه و اعلان‌های گوشی گیر کرده و کم‌کم راهش به خانه آرامش باز می‌شود.</p><p class="cb2"><span class="terra"><b>قسمت ۱:</b></span> دوشنبه‌ای که تمام نمی‌شد</p><p class="cb2"><span class="terra"><b>قسمت ۲:</b></span> جلسه اول و ترس از بلد نبودن</p><p class="cb2"><span class="terra"><b>قسمت ۳:</b></span> یک ساعت بدون گوشی</p><p class="sm">هر دو هفته یک قسمت ۱۵ تا ۲۰ ثانیه‌ای، با روز انتشار ثابت؛ شش قسمت در سه ماه. طنز اختصاصی برند.</p></div><div class="card imgcard in" style="--i:6"><img data-bg src="img/raha.jpg" alt="طرح شخصیت رها"></div></div>
 <p class="fr">خانه آرامش رهورا · پیشنهاد همکاری تولید محتوا</p><p class="fl">۸</p>
 </section>
 <section id="formats" lang="fa" dir="rtl">
@@ -196,6 +229,7 @@ body.scroll #bar{display:none}
 <p class="fr">خانه آرامش رهورا · پیشنهاد همکاری تولید محتوا</p><p class="fl">۱۵</p>
 </section>
 <section id="beyond" lang="fa" dir="rtl">
+<img class="bg" data-bg src="img/street.jpg" alt=""><div class="scrim"></div>
 <div class="ring"></div><div class="ring2"></div>
 <p class="eyebrow in">بیرون از اینستاگرام</p>
 <h2 class="in" style="--i:1">محله را بیرون از گوشی هم می‌بینیم</h2><div class="grid2 fill rows2"><div class="card  in" style="--i:2"><div class="hd"><p class="badge">۱</p><h3>تبلیغ محیطی محله</h3></div><p class="cb">تراکت، استند و بنر در شعاع نزدیک مجموعه، با کد اسکن که مستقیم به صفحه و برنامه کلاس‌ها می‌رسد.</p></div><div class="card  in" style="--i:3"><div class="hd"><p class="badge">۲</p><h3>همکاری با کسب‌وکارهای محله</h3></div><p class="cb">کافه‌ها، کتاب‌فروشی‌ها و فروشگاه‌های سلامت: محتوای مشترک و کارت دعوت جلسه آزمایشی.</p></div><div class="card  in" style="--i:4"><div class="hd"><p class="badge">۳</p><h3>شبکه مربیان</h3></div><p class="cb">هر مربی محتوای خودش را بازنشر می‌کند. مخاطبان قبلی مربیان، اولین موج ورودی صفحه هستند.</p></div><div class="card  in" style="--i:5"><div class="hd"><p class="badge">۴</p><h3>یوگا پشت میز</h3></div><p class="cb">یک بسته کوتاه برای شرکت‌ها و دفترهای اطراف؛ راهی برای معرفی رهورا به کارمندان محله.</p></div></div><p class="sm in" style="--i:7;margin-top:20px">این‌ها پیشنهادهای مکمل هستند؛ محتوایشان را با صفحه هماهنگ می‌کنیم و هزینه اجرای تبلیغات در بودجه این پیشنهاد نیست.</p>
@@ -221,7 +255,8 @@ body.scroll #bar{display:none}
 <p class="fr">خانه آرامش رهورا · پیشنهاد همکاری تولید محتوا</p><p class="fl">۱۹</p>
 </section>
 <section id="next" lang="fa" dir="rtl">
-<div class="sunup" style="position:absolute;left:220px;top:640px;width:300px;height:300px"><div class="sun glow" style="width:300px;height:300px;border-radius:150px"></div></div><svg class="land" aria-hidden="true" viewBox="0 0 1920 280" width="1920" height="280" data-h="280" style="position:absolute;left:0;top:800px"></svg><img style="position:absolute;left:128px;top:70px;width:200px;height:166px;object-fit:contain" src="logo.webp" alt="لوگوی نشان استدیو">
+<img class="bg" data-bg src="img/sunrise.jpg" alt=""><div class="scrim"></div>
+<div class="sunup" style="position:absolute;left:220px;top:640px;width:300px;height:300px"><div class="sun glow" style="width:300px;height:300px;border-radius:150px"></div></div><svg class="land" aria-hidden="true" viewBox="0 0 1920 280" width="1920" height="280" data-h="280" style="position:absolute;left:0;top:800px"></svg><img style="position:absolute;left:128px;top:70px;width:200px;height:166px;object-fit:contain" src="logo.webp" onerror="this.remove()" alt="لوگوی نشان استدیو">
 <p class="eyebrow in">گام بعدی</p>
 <h2 class="in" style="--i:1">برای شروع، سه قدم</h2><div class="row"><div class="card  in" style="--i:2"><div class="hd"><p class="badge">۱</p><h3>تأیید پیشنهاد</h3></div><p class="cb">مرور این برنامه با شما و نهایی‌کردن قرارداد سه‌ماهه</p></div><div class="card  in" style="--i:4"><div class="hd"><p class="badge">۲</p><h3>هفته آماده‌سازی</h3></div><p class="cb">هویت بصری، فهرست کلاس‌ها، شهریه و معرفی مربیان</p></div><div class="card  in" style="--i:6"><div class="hd"><p class="badge">۳</p><h3>اولین روز فیلم‌برداری</h3></div><p class="cb">ضبط تور خانه آرامش و معرفی مربیان؛ شروع انتشار</p></div></div><p class="quote cen in" style="--i:8;margin-top:44px;font-size:46px">خانه آرامش رهورا؛ همین نزدیکی، جایی برای مکث</p>
 <p class="fr">خانه آرامش رهورا · پیشنهاد همکاری تولید محتوا</p><p class="fl">۲۰</p>
@@ -229,6 +264,7 @@ body.scroll #bar{display:none}
 <div id="bar"></div>
 <div id="nav"><button id="pv" aria-label="اسلاید قبل">›</button><span id="cnt"></span><button id="nx" aria-label="اسلاید بعد">‹</button><button id="fs" aria-label="تمام‌صفحه">⛶</button></div>
 <script>
+document.querySelectorAll('img[data-bg]').forEach(i=>{const ok=()=>{if(i.classList.contains('bg'))i.closest('section').classList.add('has-img');else if(i.classList.contains('orbimg'))i.classList.add('ok');else i.parentElement.classList.add('ok')};i.addEventListener('error',()=>i.remove());if(i.complete){if(i.naturalWidth)ok();else i.remove()}else i.addEventListener('load',ok)});
 const S=[...document.querySelectorAll('section')],fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
 let cur=0,mode='';
 function wave(y,a,p,ph){let d='';for(let i=0;i<=60;i++){const x=-160+2240*i/60;d+=(i?' L':'M')+x.toFixed(0)+' '+(y+a*Math.sin(2*Math.PI*x/p+ph)).toFixed(0)}return d}
